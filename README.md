@@ -3,14 +3,14 @@
 A small, fast hardware monitor that sits in a corner of your screen. Written in Rust.
 
 <p>
-  <img src="docs/dashboard.png" alt="Dashboard" width="300">
+  <img src="docs/dashboard.png" alt="Dashboard" width="272">
   &nbsp;&nbsp;
   <img src="docs/osd.png" alt="OSD overlay" width="250">
 </p>
 
 ## Features
 
-- **Live temperatures**: CPU, GPU (edge and hotspot), RAM (DDR5) and every disk, on analog-style dials with LCD readouts
+- **Live temperatures**: CPU, GPU (edge and hotspot), RAM (DDR5) and every disk, in a compact widget that takes little screen space
 - **Usage**: CPU total and each core, GPU load, power, clock and fan, RAM
 - **Internet speed in real MB/s**, updated twice a second, with Mbps next to it. Only the adapter that actually carries your internet is measured (it follows Wi-Fi, Ethernet or phone tethering), so LAN file copies and VPN tunnels don't inflate it.
 - **Speed bar**: a small always-visible download/upload bar you can drag anywhere
@@ -20,7 +20,7 @@ A small, fast hardware monitor that sits in a corner of your screen. Written in 
 - **Alerts and notifications**: high CPU, GPU or RAM temperature, RAM almost full ("apps may crash"), CPU busy for a long time, disk failing or full. Each alert names the app causing it.
 - **Processes**: apps grouped by name, with suggestions for heavy or unneeded background apps. End any of them from inside the app (system processes are protected).
 - **Stress test and benchmark**: puts 100% load on all CPU cores and the GPU (Vulkan, DirectX 12 or Metal). Shows a GFLOPS score, live temperatures and a throttling check. Stops by itself at 95 °C. Copy the result or save it as an image to share.
-- **Two styles**: a full HUD dashboard, or a minimal OSD overlay for gaming. Double-click to switch.
+- **Two styles**: a compact dashboard, or a minimal OSD overlay for gaming. Double-click to switch. Per-core bars and a usage graph can be turned on in Settings.
 - Starts with the computer, snaps to any corner or can be dragged anywhere. Other apps can cover it (or keep it on top in Settings). Tool windows open docked beside the widget.
 
 ## Download
