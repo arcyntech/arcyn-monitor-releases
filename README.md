@@ -40,7 +40,7 @@ Go to [**Releases**](https://github.com/arcyntech/arcyn-monitor-releases/release
 
 | | Windows | Linux | macOS |
 |---|---|---|---|
-| CPU temp | CPU die sensor (AMD CCD / Intel package), averaged over 3 s. Needs PawnIO and admin rights | `k10temp` (Tccd, else Tctl) / `coretemp` | Apple SMC/HID sensors |
+| CPU temp | CPU die sensor (AMD CCD / Intel package), average of the last second. Needs PawnIO and admin rights | `k10temp` (Tccd, else Tctl) / `coretemp` | Apple SMC/HID sensors |
 | GPU | AMD (ADL), NVIDIA (NVML) | AMD (amdgpu), NVIDIA (NVML) | Apple GPU usage and temperature |
 | RAM temp | DDR5 SPD hub (PawnIO) | `spd5118` / `jc42` | - |
 | Disk temp and health | Built in | NVMe temp, `smartctl` for health | `diskutil` SMART status |
