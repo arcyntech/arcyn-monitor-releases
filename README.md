@@ -80,4 +80,7 @@ Arcyn Monitor is free to use. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.m
 
 ## Issues and ideas
 
-Found a bug or want a feature? Open an [issue](https://github.com/arcyntech/arcyn-monitor-releases/issues).
+- Found a bug? [Report it here](https://github.com/arcyntech/arcyn-monitor-releases/issues/new?template=bug_report.yml). The form asks for your system and app version, so we can find the problem faster.
+- Want a feature? [Suggest it here](https://github.com/arcyntech/arcyn-monitor-releases/issues/new?template=feature_request.yml).
+
+If the app is useful to you, a star on this repo helps other people find it.

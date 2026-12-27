@@ -1,0 +1,55 @@
+name: Report a bug
+description: Something is wrong, missing or shows a strange number
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Tell us what you saw and what you expected. You can write in English or Bangla, and paste a screenshot here.
+      placeholder: "Example: the GPU temperature stays at 0, but another app shows 55 °C."
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we see it too?
+      description: The steps, if you know them. Skip this if it happens on its own.
+      placeholder: |
+        1. Open the stress test
+        2. Click Start
+        3. ...
+  - type: dropdown
+    id: os
+    attributes:
+      label: Your system
+      options:
+        - Windows 11
+        - Windows 10
+        - macOS (Apple Silicon)
+        - macOS (Intel)
+        - Linux
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Arcyn Monitor version
+      description: You can find it at the bottom of Settings.
+      placeholder: "1.2.8"
+    validations:
+      required: true
+  - type: input
+    id: hardware
+    attributes:
+      label: CPU and GPU
+      description: Helps with wrong or missing temperatures. On Linux, add the distribution too.
+      placeholder: "Ryzen 7 7700, RX 6600"
+  - type: textarea
+    id: selftest
+    attributes:
+      label: Sensor readings (optional)
+      description: |
+        For wrong or missing readings, run `arcyn-monitor --selftest` in a terminal and paste the result.
+        It lists your hardware, drives and current readings. This page is public, so remove anything you don't want to share.
+      render: json

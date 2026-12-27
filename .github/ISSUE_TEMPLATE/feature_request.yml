@@ -1,0 +1,16 @@
+name: Suggest an idea
+description: Something you would like Arcyn Monitor to do
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like it to do?
+      description: You can write in English or Bangla.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: When would you use it?
+      description: A real example helps us build the right thing.
