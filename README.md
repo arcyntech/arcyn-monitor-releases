@@ -14,7 +14,7 @@ A small, fast hardware monitor that sits in a corner of your screen. Written in 
 - **Usage**: CPU total and each core, GPU load, power, clock and fan, RAM
 - **Internet speed in real MB/s**, updated twice a second, with Mbps next to it. Only the adapter that actually carries your internet is measured (it follows Wi-Fi, Ethernet or phone tethering), so LAN file copies and VPN tunnels don't inflate it.
 - **Speed bar**: a small always-visible download/upload bar you can drag anywhere
-- **RAM clean and Boost**: free memory that apps hold but don't use, or close chosen background apps and clean in one click. Optional auto clean when RAM stays above a limit.
+- **RAM clean and Boost**: free memory that apps hold but don't use, or close chosen background apps and clean in one click. Optional auto clean when RAM stays above a limit. RAM clean works on Windows only; on macOS and Linux, Boost closes the apps you choose.
 - **Storage**: used space, temperature and health (SMART) for every drive
 - **History**: a point is saved every 5 s for 90 days (you can change this). View Live, 1 h, 6 h, 24 h, 7 d, 30 d or 90 d with min, avg and max. Click any moment to compare **then vs now**, including which app was the heaviest. The data is plain CSV, so it opens in Excel or Sheets.
 - **Alerts and notifications**: high CPU, GPU or RAM temperature, RAM almost full ("apps may crash"), CPU busy for a long time, disk failing or full. Each alert names the app causing it.
@@ -54,14 +54,14 @@ Notes for Windows:
 - **Drag** the widget to move it. Use **Settings > Position** to snap it back to a corner.
 - **Double-click** to switch between Dashboard and OSD.
 - **Right-click**, or use the gear icon, to open Settings.
-- The top icons open **History**, **Processes**, **Stress test** and **Settings**. **CLEAN RAM** and **BOOST** sit under the readouts.
+- The top icons open **History**, **Processes**, **Stress test** and **Settings**. **CLEAN RAM** (Windows) and **BOOST** sit under the readouts.
 - Hover the speed bar or the DOWN/UP tiles to see which adapter is measured, the peak and how much was used this session.
 
 Command line:
 
 ```
 arcyn-monitor --selftest                 # print all sensor readings as JSON
-arcyn-monitor --clean-ram [--deep]       # free unused RAM and print how much
+arcyn-monitor --clean-ram [--deep]       # free unused RAM and print how much (Windows only)
 arcyn-monitor --stress 60 [--cpu-only|--gpu-only]
 arcyn-monitor --open history             # open a window at start (settings, procs, stress, history)
 ```
