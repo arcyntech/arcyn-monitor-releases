@@ -29,7 +29,7 @@ Go to [**Releases**](https://github.com/arcyntech/arcyn-monitor-releases/release
 
 | OS | File | Notes |
 |---|---|---|
-| Windows 10/11 | `ArcynMonitor-Setup-x.y.z.exe` | Recommended. Optionally installs the PawnIO driver for real CPU core and RAM temperatures. |
+| Windows 10/11 | `ArcynMonitor-Setup-x.y.z.msi` | Recommended. Also replaces version 1.2.7 and older; your settings and history stay. |
 | Windows (portable) | `...-windows-x64-portable.zip` | No install needed. Run `arcyn-monitor.exe`. |
 | macOS 11+ (Apple Silicon and Intel) | `...-macos-universal.dmg` | Drag to Applications. The first time, right-click the app and choose **Open**. |
 | Linux x64 | `...-linux-x64.tar.gz` | Extract it and run `./install.sh` |
@@ -46,7 +46,7 @@ Go to [**Releases**](https://github.com/arcyntech/arcyn-monitor-releases/release
 | Disk temp and health | Built in | NVMe temp, `smartctl` for health | `diskutil` SMART status |
 
 Notes for Windows:
-- Real CPU core and RAM temperatures need the free **PawnIO** driver and administrator rights. The installer sets up a logon task, so the app starts as admin **without a UAC prompt** each time.
+- Real CPU core and RAM temperatures need the free [**PawnIO**](https://pawnio.eu) driver and administrator rights. To get the driver, open **Settings** and choose **Get PawnIO**. The installer sets up a logon task, so the app starts as admin **without a UAC prompt** each time.
 - If you used the portable zip, open **Settings**, then **Restart as administrator**.
 
 ## Using it
